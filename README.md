@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Welcome to Orqelix
 
-<!--
-**ORQELIX/orqelix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Learn Tech. Build Solutions. Lead Innovation.
 
-Here are some ideas to get you started:
+We build:
+- 🤖 AI & Machine Learning Solutions
+- 🌐 Custom Websites & Software
+- 🐍 Python Automation
+- 🐧 Linux & Technical Support
+- 💡 Real-World Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect With Us
+- 🌐 Instagram: @orqelix.tech
+- 📧 Email: orqelix@gmail.com
+
+Building technology that transforms ideas into reality.
